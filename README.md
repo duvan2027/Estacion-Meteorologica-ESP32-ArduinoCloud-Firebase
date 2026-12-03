@@ -1,7 +1,7 @@
 # SEM4 — Estación meteorológica ESP32 + BME280
 
 ## Estado del proyecto
-Código preparado para Arduino Cloud y Firebase RTDB. **No se afirma compilación ni transmisión Firebase verificada.** Se requiere compilar y probar en la placa real.
+El prototipo físico ESP32 + BME280 fue compilado y cargado correctamente. Se comprobó la transmisión de temperatura, humedad y presión a Arduino Cloud y Firebase Realtime Database, incluyendo diez registros automáticos en el historial de Firebase, fecha y hora UTC, y visualización en el dashboard. Durante las pruebas se observaron desconexiones intermitentes MQTT de Arduino Cloud.
 
 ## Hardware
 ESP32 Dev Module + BME280 I²C; SDA GPIO21, SCL GPIO22, 3V3 y GND. Librerías: ArduinoIoTCloud, Arduino_ConnectionHandler, Adafruit BME280, Adafruit Unified Sensor, ArduinoJson v7. El paquete ESP32 de Espressif está instalado localmente en versión 3.3.12.
